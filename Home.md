@@ -37,6 +37,7 @@ For more details please refer to the following pages:
 * [What is PKI?](What is PKI%3F)
 * [Supported standards] (Supported standards)
 * [Supported system] (Supported system)
+* [Feeling XiPKI](Feeling XiPKI)
 * [Download and Install XiPKI]
 * [Basic technologies]
 * [Configure CA]
