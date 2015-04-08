@@ -28,65 +28,51 @@
 
 [RFC3647](https://tools.ietf.org/html/rfc3647) - Internet X.509 Public Key Infrastructure Certificate Policy and Certification Practices Framework
 
-RFC3447 - Public-Key Cryptography Standards (PKCS) #1: RSA Cryptography Specifications Version 2.1
+[RFC3447](https://tools.ietf.org/html/rfc3447) - Public-Key Cryptography Standards (PKCS) #1: RSA Cryptography Specifications Version 2.1
 
-RFC3279 - Algorithms and Identifiers for the Internet X.509 Public Key Infrastructure Certificate and Certificate Revocation List (CRL) Profile
+[RFC3279](https://tools.ietf.org/html/rfc3279) - Algorithms and Identifiers for the Internet X.509 Public Key Infrastructure Certificate and Certificate Revocation List (CRL) Profile
 
-RFC3278 - Use of Elliptic Curve Cryptography (ECC) Algorithms in Cryptographic Message Syntax (CMS)
+[RFC4055](https://tools.ietf.org/html/rfc4055) - Additional Algorithms and Identifiers for RSA Cryptography for use in the Internet X.509 Public Key Infrastructure Certificate and Certificate Revocation List (CRL) Profile
 
-RFC3029 - Internet X.509 Public Key Infrastructure Data Validation and Certification Server Protocols
+[RFC5480](https://tools.ietf.org/html/rfc5480) - Elliptic Curve Cryptography Subject Public Key Information
 
-RFC2986 - PKCS #10: Certification Request Syntax Specification Version 1.7
+[RFC5758](https://tools.ietf.org/html/rfc5758) - Internet X.509 Public Key Infrastructure: Additional Algorithms and Identifiers for DSA and ECDSA
 
-RFC2985 - PKCS #9: Selected Object Classes and Attribute Types Version 2.0
+[RFC2986](https://tools.ietf.org/html/rfc2986) - PKCS #10: Certification Request Syntax Specification Version 1.7
 
-RFC2898 - PKCS #5: Password-Based Cryptography Specification Version 2.0
+[RFC2898](https://tools.ietf.org/html/rfc2898) - PKCS #5: Password-Based Cryptography Specification Version 2.0
 
-RFC2847 - LIPKEY - A Low Infrastructure Public Key Mechanism Using SPKM
+[RFC2528](https://tools.ietf.org/html/rfc2528) - Internet X.509 Public Key Infrastructure Representation of Key Exchange Algorithm (KEA) Keys in Internet X.509 Certificates
 
-RFC2693 - SPKI Certificate Theory
+[RFC2437](https://tools.ietf.org/html/rfc2437) - PKCS #1: RSA Cryptography Specifications Version 2.0
 
-RFC2692 - SPKI Requirements
+[RFC2314](https://tools.ietf.org/html/rfc2314) - PKCS #10: Certification Request Syntax Version 1.5
 
-RFC2559 - Internet X.509 Public Key Infrastructure Operational Protocols - LDAPv2
-
-RFC2528 - Internet X.509 Public Key Infrastructure Representation of Key Exchange Algorithm (KEA) Keys in Internet X.509 Certificates
-
-RFC2510 - Internet X.509 Public Key Infrastructure Certificate Management Protocols
-
-RFC2459 - Internet X.509 Public Key Infrastructure Certificate and CRL Profile
-
-RFC2437 - PKCS #1: RSA Cryptography Specifications Version 2.0
-
-RFC2314 - PKCS #10: Certification Request Syntax Version 1.5
-
-RFC2313 - PKCS #1: RSA Encryption Version 1.5
+[RFC2313](https://tools.ietf.org/html/rfc2313) - PKCS #1: RSA Encryption Version 1.5
 
 # ANSI Financial Industry PKI Standards
 
 # PKCS Serials
+
 The PKCS series of cryptographic standards is managed by RSA Security Inc. The PKCS standards have moved beyond being proprietary and have equivalent standing in most of the PKI community as IETF or IEEE standards.
 
 PKCS #1 - RSA Cryptography Standard
 
-PKCS #3 - Diffie-Hellman Key Agreement Standard
-
 PKCS #5 - Password-Based Cryptography Standard
 
-PKCS #6 - Extended-Certificate Syntax Standard
-
-PKCS #7 - Cryptographic Message Syntax Standard
-
 PKCS #8 - Private-Key Information Syntax Standard
-
-PKCS #9 - Selected Attribute Types
 
 PKCS #10 - Certification Request Syntax Standard
 
 PKCS #11 - Cryptographic Token Interface Standard
 
-PKCS #12 - Personal Information Exchange Syntax Standard
-
 PKCS #13 - Elliptic Curve Cryptography Standard
 
-PKCS #15 - Cryptographic Token Information Format Standard 
+# Germany national standards
+
+[CommonPKIv2.0](http://www.t7ev.org/T7-de/Common-PKI-v20-Spezifikation) Common PKI Specification Version 2.0
+
+[BSI TR-03111](https://www.bsi.bund.de/DE/Publikationen/TechnischeRichtlinien/tr03111/index_htm.html) Technical Guideline TR-03111: Elliptic Curve Cryptography version 2.0
+
+[gemSpec_PKI](https://gematik.de/cms/media/dokumente/ors1_release_1_4/ORS1_Uebergreifende_Spezifikationen_20140929.zip) Gematik PKI Specification for the phase ORS1 (online rollout level 1)
+
