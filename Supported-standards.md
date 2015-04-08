@@ -64,6 +64,8 @@ PKCS #10 - Certification Request Syntax Standard
 
 PKCS #11 - Cryptographic Token Interface Standard
 
+PKCS #12 - Personal Information Exchange Syntax Standard
+
 PKCS #13 - Elliptic Curve Cryptography Standard
 
 # Germany National Standards
