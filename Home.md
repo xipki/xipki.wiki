@@ -6,11 +6,13 @@ Security is the heart spirit of XiPKI. All passwords, like passwords for databas
 
 XiPKI is programmed in Java and is OSGi-based. It runs on almost every operation systems with Java Runtime Environment 7 and 8, e.g. Linux, Unix, Windows and Mac OS X. 
 
-XiPKI is very compact, it contains only about 80,000 line java code.
+XiPKI is very compact, it contains only about 80,000 line java code. 
+
+XiPKI is opensource, this simplifies the security audit. 
+
+XiPKI is very stable, both CA and OCSP responder can be driven by multiple software instances in load-balance mode.
 
 XiPKI accesses the database directly via SQL. Thus XiPKI is very performant and is able to execute very complex database operations. An XiPKI CA can issue up to thousand certificates per second. And an XiPKI OCSP responder can answers multiple thousand OCSP requests per second.
-
-
 
 For more details please refer to the following pages:
 * [What is PKI?](What is PKI%3F)
