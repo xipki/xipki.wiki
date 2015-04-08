@@ -10,25 +10,29 @@ XiPKI (eXtensible and sImple Public Infrastructure) is an opensource software th
 * QA component of CA,
 * QA component of OCSP responder,
 * toolkits to manages keys based on HSM and file-system,
-* database tool to initialize database
-* database tool to update XiPKI and change backend database system
+* database tool to initialize database, update XiPKI and change backend database system
 * audit system for file system and syslog
 
-Security is the heart spirit of XiPKI. All passwords, like passwords for database, HSM and Keystore, can be configured in an encrypted format. Passwords will not be logged and displayed in plain text.
+Security is the heart spirit of XiPKI. All passwords, like passwords for database, HSM and Keystore, can be encrypted by the master password. Passwords will not be logged and displayed in plain text. The master password is entered in a secure manner, this gives the keylogger no chance.
 
-XiPKI is programmed in Java and is OSGi-based. It runs on almost every operation systems with Java Runtime Environment 7 and 8, e.g. Linux, Unix, Windows and Mac OS X. 
+An XiPKI CA instance can manage multiple CAs, and an XiPKI OCSP responder can serve multiple CAs.
 
-XiPKI is very compact, it contains only about 80,000 line java code. 
-
-XiPKI is opensource, this simplifies the security audit. 
+XiPKI is programmed in Java and is OSGi-based. It runs on almost every operation systems with Java Runtime Environment 7 and 8, e.g. Linux, Unix, Windows and Mac OS X.
 
 XiPKI is very stable, both CA and OCSP responder can be driven by multiple software instances in load-balance mode.
 
-XiPKI accesses the database directly via SQL. Thus XiPKI is very performant and is able to execute very complex database operations. An XiPKI CA can issue up to thousand certificates per second. And an XiPKI OCSP responder can answers multiple thousand OCSP requests per second.
+XiPKI accesses the database directly via SQL. Thus XiPKI is very performant and is able to execute very complex database operations. An XiPKI CA can issue up to thousand certificates per second. And an XiPKI OCSP responder can answers several thousand OCSP requests per second.
+
+XiPKI is very compact and is opensource, the java code is only of about 80,000 lines. The required dependencies are very restricted. Only about 5 external jars are required if audit over syslog is not activated, and only about 5 additional jars for support of audit over syslog. This simplifies the security audit.
+
+All configurations of XiPKI CA except those of database are stored centrally in database. This enables the change of software and addition of new instance without reconfiguration.
+
+The embedded database tool enables smoothy change of backend database system and change of database schemata
+
+XiPKI OCSP responder supports the germany Common PKI standard.
 
 For more details please refer to the following pages:
 * [What is PKI?](What is PKI%3F)
-* [Why XiPKI?]
 * [Supported standards]
 * [Supported system]
 * [Download and Install XiPKI]
