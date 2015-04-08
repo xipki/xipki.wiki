@@ -1,12 +1,12 @@
 # IETF RFCs
 
-RFC5280 - Internet X.509 Public Key Infrastructure Certificate and Certificate Revocation List (CRL) Profile. Obsoletes RFC 3280
+[RFC5280](https://tools.ietf.org/html/rfc5280) - Internet X.509 Public Key Infrastructure Certificate and Certificate Revocation List (CRL) Profile. Obsoletes RFC 3280
 
-RFC3280 - Internet X.509 Public Key Infrastructure Certificate and Certificate Revocation List (CRL) Profile. Obsoleted by RFC 5280
+[RFC3280](https://tools.ietf.org/html/rfc3280) - Internet X.509 Public Key Infrastructure Certificate and Certificate Revocation List (CRL) Profile. Obsoleted by RFC 5280
 
-RFC4325 - Internet X.509 Public Key Infrastructure Authority Information Access Certificate Revocation List (CRL) Extension. Obsoleted by RFC 5280
+[RFC4325](https://tools.ietf.org/html/rfc4325) - Internet X.509 Public Key Infrastructure Authority Information Access Certificate Revocation List (CRL) Extension. Obsoleted by RFC 5280
 
-RFC4630 - Update to DirectoryString Processing in the Internet X.509 Public Key Infrastructure Certificate and Certificate Revocation List (CRL) Profile. Obsoleted by RFC 5280
+[RFC4630](https://tools.ietf.org/html/rfc4630) - Update to DirectoryString Processing in the Internet X.509 Public Key Infrastructure Certificate and Certificate Revocation List (CRL) Profile. Obsoleted by RFC 5280
 
 [RFC6960](https://tools.ietf.org/html/rfc6960) - X.509 Internet Public Key Infrastructure Online Certificate Status Protocol - OCSP. Obsoletes RFC 2560 and 6277
 
@@ -22,23 +22,13 @@ RFC4630 - Update to DirectoryString Processing in the Internet X.509 Public Key 
 
 [RFC4211](https://tools.ietf.org/html/rfc4211) - Internet X.509 Public Key Infrastructure - Certificate Request Message Format (CRMF)
 
-RFC3739 - Internet X.509 Public Key Infrastructure: Qualified Certificates Profile
+[RFC3739](https://tools.ietf.org/html/rfc3739) - Internet X.509 Public Key Infrastructure: Qualified Certificates Profile
 
-RFC3779 - X.509 Extensions for IP Addresses and AS Identifiers
+[RFC3779](https://tools.ietf.org/html/rfc3779) - X.509 Extensions for IP Addresses and AS Identifiers
 
-BCP0086 - Determining Strengths For Public Keys Used For Exchanging Symmetric Keys
-
-RFC3739 - Internet X.509 Public Key Infrastructure: Qualified Certificates Profile
-
-RFC3709 - Internet X.509 Public Key Infrastructure: Logotypes in X.509 Certificates
-
-RFC3647 - Internet X.509 Public Key Infrastructure Certificate Policy and Certification Practices Framework
-
-RFC3628 - Policy Requirements for Time-Stamping Authorities (TSAs)
+[RFC3647](https://tools.ietf.org/html/rfc3647) - Internet X.509 Public Key Infrastructure Certificate Policy and Certification Practices Framework
 
 RFC3447 - Public-Key Cryptography Standards (PKCS) #1: RSA Cryptography Specifications Version 2.1
-
-RFC3379 - Delegated Path Validation and Delegated Path Discovery Protocol Requirements
 
 RFC3279 - Algorithms and Identifiers for the Internet X.509 Public Key Infrastructure Certificate and Certificate Revocation List (CRL) Profile
 
