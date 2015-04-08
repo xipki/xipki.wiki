@@ -1,23 +1,28 @@
 # IETF RFCs
-[RFC6960](https://tools.ietf.org/html/rfc6960) - X.509 Internet Public Key Infrastructure Online Certificate Status Protocol - OCSP
 
-[RFC2560](https://tools.ietf.org/html/rfc2560) - X.509 Internet Public Key Infrastructure Online Certificate Status Protocol - OCSP
+RFC5280 - Internet X.509 Public Key Infrastructure Certificate and Certificate Revocation List (CRL) Profile. Obsoletes RFC 3280
 
-RFC2527 - Internet X.509 Public Key Infrastructure Certificate Policy and Certification Practices Framework. Superseded by RFC 3647.
+RFC3280 - Internet X.509 Public Key Infrastructure Certificate and Certificate Revocation List (CRL) Profile. Obsoleted by RFC 5280
 
-RFC3647 - Internet X.509 Public Key Infrastructure Certificate Policy and Certification Practices Framework. Supersedes RFC 2527.
+RFC4325 - Internet X.509 Public Key Infrastructure Authority Information Access Certificate Revocation List (CRL) Extension. Obsoleted by RFC 5280
 
-RFC2511 - Internet X.509 Certificate Request Message Format
+RFC4630 - Update to DirectoryString Processing in the Internet X.509 Public Key Infrastructure Certificate and Certificate Revocation List (CRL) Profile. Obsoleted by RFC 5280
 
-RFC2797 - Certificate Management Messages over CMS
+[RFC6960](https://tools.ietf.org/html/rfc6960) - X.509 Internet Public Key Infrastructure Online Certificate Status Protocol - OCSP. Obsoletes RFC 2560 and 6277
 
-RFC3039 - Internet X.509 Public Key Infrastructure Qualified Certificates Profile
+[RFC6277](https://tools.ietf.org/html/rfc6277) - Online Certificate Status Protocol Algorithm Agility. Obsoleted by RFC 6960
 
-RFC3161 - Internet X.509 Public Key Infrastructure Time-Stamp Protocol (TSP)
+[RFC2560](https://tools.ietf.org/html/rfc2560) - X.509 Internet Public Key Infrastructure Online Certificate Status Protocol - OCSP. Obsoleted by RFC 6960
 
-RFC3281 - An Internet Attribute Certificate Profile for Authorization 
+[RFC2527](https://tools.ietf.org/html/rfc2527) - Internet X.509 Public Key Infrastructure Certificate Policy and Certification Practices Framework. Obsoleted by RFC 3647.
 
-RFC2510 - Internet X.509 Public Key Infrastructure Certificate Management Protocols 
+[RFC3647](https://tools.ietf.org/html/rfc3647) - Internet X.509 Public Key Infrastructure Certificate Policy and Certification Practices Framework. Obsoletes RFC 2527.
+
+[RFC4210](https://tools.ietf.org/html/rfc4210) - Internet X.509 Public Key Infrastructure - Certificate Management Protocol (CMP)
+
+[RFC4211](https://tools.ietf.org/html/rfc4211) - Internet X.509 Public Key Infrastructure - Certificate Request Message Format (CRMF)
+
+RFC3739 - Internet X.509 Public Key Infrastructure: Qualified Certificates Profile
 
 RFC3779 - X.509 Extensions for IP Addresses and AS Identifiers
 
@@ -34,8 +39,6 @@ RFC3628 - Policy Requirements for Time-Stamping Authorities (TSAs)
 RFC3447 - Public-Key Cryptography Standards (PKCS) #1: RSA Cryptography Specifications Version 2.1
 
 RFC3379 - Delegated Path Validation and Delegated Path Discovery Protocol Requirements
-
-RFC3280 - Internet X.509 Public Key Infrastructure Certificate and Certificate Revocation List (CRL) Profile
 
 RFC3279 - Algorithms and Identifiers for the Internet X.509 Public Key Infrastructure Certificate and Certificate Revocation List (CRL) Profile
 
