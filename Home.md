@@ -4,7 +4,11 @@ XiPKI is a software that implements the PKI eco system, including Certification 
 
 For more details please refer to the following pages:
 
-* [What is PKI?](What%20is%20PKI%3F)
-* [Quick Start](Quick%20Start)
-* [FAQ](FAQ)
-* 
+* [What is PKI?](What is PKI?)
+* [Supported standards] (Supported standards)
+* [Quick start](Quick Start)
+* [How to specify a signer?](How to specify a signer?)
+* [Add a new CA](Add a new CA)
+* [Generate a new Root CA](Generate a new Root CA)
+* [Change an existing CA](Change an existing CA)
+* [FAQ](FAQ) 
