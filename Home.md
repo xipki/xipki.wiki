@@ -23,7 +23,7 @@ XiPKI is very stable and provides high availability, both CA and OCSP responder 
 
 XiPKI accesses the database directly via SQL. Thus XiPKI is very performant and is able to execute very complex database operations. An XiPKI CA can issue up to thousand certificates per second. And an XiPKI OCSP responder can answers several thousand OCSP requests per second.
 
-XiPKI is very compact and is opensource, the java code is only of about 80,000 lines. The required dependencies are very restricted. Only about 5 external jars are required if audit over syslog is not activated, and only about 5 additional jars for support of audit over syslog. This simplifies the security audit.
+XiPKI is very compact and is opensource, the java code is only of about 80,000 lines. The required dependencies are very restricted. Only about 5 external jars are required if audit over syslog is not activated, and only about 5 additional jars for support of audit over syslog. The whole runtime environment including the underlying apache karaf container is only of about 30 MB. This simplifies the security audit.
 
 All configurations of XiPKI CA except those of database are stored centrally in database. This enables the change of software and addition of new instance without reconfiguration.
 
