@@ -1,6 +1,6 @@
 What is XiPKI?
 
-XiPKI (eXtensible and sImple Public Infrastructure) is an opensource software that implements the complete PKI system with following components:
+Fast, simple, reliable. XiPKI (eXtensible and sImple Public Infrastructure) is a zero-overhead production PKI. XiPKI consists of following components:
 * Certification authority (CA),
 * OCSP responder,
 * CA client SDK,
