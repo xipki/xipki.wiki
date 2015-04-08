@@ -38,7 +38,7 @@ For more details please refer to the following pages:
 * [Supported standards] (Supported standards)
 * [Supported system] (Supported system)
 * [Feeling XiPKI](Feeling XiPKI)
-* [Download and Install XiPKI]
+* [Install XiPKI]
 * [Basic technologies]
 * [Configure CA]
 * [Configure OCSP]
