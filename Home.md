@@ -4,4 +4,4 @@ XiPKI is a software that implements the PKI eco system, including Certification 
 
 For more details please refer to the following pages:
 
-[xipki/xipki/wiki/FAQ](FAQ)
+[FAQ](FAQ)
