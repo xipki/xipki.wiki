@@ -19,7 +19,7 @@ An XiPKI CA instance can manage multiple CAs, and an XiPKI OCSP responder can se
 
 XiPKI is programmed in Java and is OSGi-based. It runs on almost every operation systems with Java Runtime Environment 7 and 8, e.g. Linux, Unix, Windows and Mac OS X.
 
-XiPKI is very stable, both CA and OCSP responder can be driven by multiple software instances in load-balance mode.
+XiPKI is very stable and provides high availability, both CA and OCSP responder can be driven by multiple software instances in load-balancing mode.
 
 XiPKI accesses the database directly via SQL. Thus XiPKI is very performant and is able to execute very complex database operations. An XiPKI CA can issue up to thousand certificates per second. And an XiPKI OCSP responder can answers several thousand OCSP requests per second.
 
