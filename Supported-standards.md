@@ -70,7 +70,7 @@ PKCS #13 - Elliptic Curve Cryptography Standard
 
 # Germany national standards
 
-[CommonPKIv2.0](http://www.t7ev.org/T7-de/Common-PKI-v20-Spezifikation) Common PKI Specification Version 2.0
+[CommonPKI](http://www.t7ev.org/T7-de/Common-PKI-v20-Spezifikation) Common PKI Specification Version 2.0
 
 [BSI TR-03111](https://www.bsi.bund.de/DE/Publikationen/TechnischeRichtlinien/tr03111/index_htm.html) Technical Guideline TR-03111: Elliptic Curve Cryptography version 2.0
 
