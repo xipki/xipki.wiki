@@ -1,6 +1,18 @@
 What is XiPKI?
 
-XiPKI (eXtensible and sImple Public Infrastructure) is an opensource software that implements the complete PKI system, including Certification authority (CA), OCSP responder, CA client SDK, OCSP Client SDK and toolkits to manages keys based on HSM and file-system.
+XiPKI (eXtensible and sImple Public Infrastructure) is an opensource software that implements the complete PKI system with following components:
+* Certification authority (CA),
+* OCSP responder,
+* CA client SDK,
+* CA client shell,
+* OCSP client SDK,
+* OCSP client shell,
+* QA component of CA,
+* QA component of OCSP responder,
+* toolkits to manages keys based on HSM and file-system,
+* database tool to initialize database
+* database tool to update XiPKI and change backend database system
+* audit system for file system and syslog
 
 Security is the heart spirit of XiPKI. All passwords, like passwords for database, HSM and Keystore, can be configured in an encrypted format. Passwords will not be logged and displayed in plain text.
 
