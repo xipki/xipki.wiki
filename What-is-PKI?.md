@@ -24,3 +24,12 @@ Due to the fact that the CRL is large and issued in long interval, like one mont
 
 * Online Certificate Status Protocol (OCSP)
 The OCSP provides up-to-date status of a certificate. The client ask an OCSP responder about status of given certificates. The responder answers immediately with the corresponding certificate status (revoked, unkown, good).
+
+## External Links
+* White papers of OASIS PKI working group
+ * [PKI and Financial Return on Investment](http://www.oasis-pki.org/pdfs/Financial_Return_on_Investment.pdf)
+ * [PKI Deployment - Business Issues](http://www.oasis-pki.org/whitepaper/deployment.pdf)
+ * [PKI Basics - A Business Perspective](http://www.oasis-pki.org/pdfs/PKI_Basics-A_business_perspective.pdf)
+ * [PKI Basics - A Technical Perspective](http://www.oasis-pki.org/pdfs/PKI_Basics-A_technical_perspective.pdf)
+
+* Standards
