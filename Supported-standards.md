@@ -50,8 +50,6 @@
 
 [RFC2313](https://tools.ietf.org/html/rfc2313) - PKCS #1: RSA Encryption Version 1.5
 
-# ANSI Financial Industry PKI Standards
-
 # PKCS Serials
 
 The PKCS series of cryptographic standards is managed by RSA Security Inc. The PKCS standards have moved beyond being proprietary and have equivalent standing in most of the PKI community as IETF or IEEE standards.
@@ -68,11 +66,11 @@ PKCS #11 - Cryptographic Token Interface Standard
 
 PKCS #13 - Elliptic Curve Cryptography Standard
 
-# Germany national standards
+# Germany National Standards
 
 [CommonPKI](http://www.t7ev.org/T7-de/Common-PKI-v20-Spezifikation) Common PKI Specification Version 2.0
 
 [BSI TR-03111](https://www.bsi.bund.de/DE/Publikationen/TechnischeRichtlinien/tr03111/index_htm.html) Technical Guideline TR-03111: Elliptic Curve Cryptography version 2.0
 
-[gemSpec_PKI](https://gematik.de/cms/media/dokumente/ors1_release_1_4/ORS1_Uebergreifende_Spezifikationen_20140929.zip) Gematik PKI Specification for the phase ORS1 (online rollout level 1)
+[gemSpec_PKI](https://gematik.de/cms/media/dokumente/ors1_release_1_4/ORS1_Uebergreifende_Spezifikationen_20140929.zip) Gematik (health care organization) PKI Specification for the phase ORS1 (online rollout level 1)
 
