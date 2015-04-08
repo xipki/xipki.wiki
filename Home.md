@@ -31,6 +31,8 @@ The embedded database tool enables smoothy change of backend database system and
 
 XiPKI OCSP responder supports the germany Common PKI standard.
 
+The embedded health check reports whether the underlying component, either CA or OCSP responder, is still healthy. This enables the external monitor system to control the healthy status of the CAs and OCSP responders, and helps the fail-over mananger and load-balancing manager to route the requests.
+
 For more details please refer to the following pages:
 * [What is PKI?](What is PKI%3F)
 * [Supported standards]
