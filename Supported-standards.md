@@ -40,35 +40,35 @@
 
 [RFC5758](https://tools.ietf.org/html/rfc5758) - Internet X.509 Public Key Infrastructure: Additional Algorithms and Identifiers for DSA and ECDSA
 
-[RFC2986](https://tools.ietf.org/html/rfc2986) - PKCS #10: Certification Request Syntax Specification Version 1.7
+[RFC2986](https://tools.ietf.org/html/rfc2986) - PKCS#10: Certification Request Syntax Specification Version 1.7
 
-[RFC2898](https://tools.ietf.org/html/rfc2898) - PKCS #5: Password-Based Cryptography Specification Version 2.0
+[RFC2898](https://tools.ietf.org/html/rfc2898) - PKCS#5: Password-Based Cryptography Specification Version 2.0
 
 [RFC2528](https://tools.ietf.org/html/rfc2528) - Internet X.509 Public Key Infrastructure Representation of Key Exchange Algorithm (KEA) Keys in Internet X.509 Certificates
 
-[RFC2437](https://tools.ietf.org/html/rfc2437) - PKCS #1: RSA Cryptography Specifications Version 2.0
+[RFC2437](https://tools.ietf.org/html/rfc2437) - PKCS#1: RSA Cryptography Specifications Version 2.0
 
-[RFC2314](https://tools.ietf.org/html/rfc2314) - PKCS #10: Certification Request Syntax Version 1.5
+[RFC2314](https://tools.ietf.org/html/rfc2314) - PKCS#10: Certification Request Syntax Version 1.5
 
-[RFC2313](https://tools.ietf.org/html/rfc2313) - PKCS #1: RSA Encryption Version 1.5
+[RFC2313](https://tools.ietf.org/html/rfc2313) - PKCS#1: RSA Encryption Version 1.5
 
 # PKCS Serials
 
-The PKCS series of cryptographic standards is managed by RSA Security Inc. The PKCS standards have moved beyond being proprietary and have equivalent standing in most of the PKI community as IETF or IEEE standards.
+The [PKCS series](http://germany.emc.com/emc-plus/rsa-labs/standards-initiatives/public-key-cryptography-standards.htm) of cryptographic standards is managed by RSA Security Inc. The PKCS standards have moved beyond being proprietary and have equivalent standing in most of the PKI community as IETF or IEEE standards.
 
-PKCS #1 - RSA Cryptography Standard
+[PKCS#1](http://germany.emc.com/emc-plus/rsa-labs/standards-initiatives/pkcs-rsa-cryptography-standard.htm) - RSA Cryptography Standard
 
-PKCS #5 - Password-Based Cryptography Standard
+[PKCS#5](http://germany.emc.com/emc-plus/rsa-labs/standards-initiatives/pkcs-5-password-based-cryptography-standard.htm) - Password-Based Cryptography Standard
 
-PKCS #8 - Private-Key Information Syntax Standard
+[PKCS#8](http://germany.emc.com/emc-plus/rsa-labs/standards-initiatives/pkcs-8-private-key-information-syntax-stand.htm) - Private-Key Information Syntax Standard
 
-PKCS #10 - Certification Request Syntax Standard
+[PKCS#10](http://germany.emc.com/emc-plus/rsa-labs/standards-initiatives/pkcs10-certification-request-syntax-standard.htm) - Certification Request Syntax Standard
 
-PKCS #11 - Cryptographic Token Interface Standard
+[PKCS#11](http://germany.emc.com/emc-plus/rsa-labs/standards-initiatives/pkcs-11-cryptographic-token-interface-standard.htm) - Cryptographic Token Interface Standard
 
-PKCS #12 - Personal Information Exchange Syntax Standard
+[PKCS#12](http://germany.emc.com/emc-plus/rsa-labs/standards-initiatives/pkcs12-personal-information-exchange-syntax-standard.htm) - Personal Information Exchange Syntax Standard
 
-PKCS #13 - Elliptic Curve Cryptography Standard
+[PKCS#13](http://germany.emc.com/emc-plus/rsa-labs/standards-initiatives/pkcs-13-elliptic-curve-cryptography-standard.htm) - Elliptic Curve Cryptography Standard
 
 # Germany National Standards
 
