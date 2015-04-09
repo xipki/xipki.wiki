@@ -60,7 +60,7 @@ Installation and configuratiom of XiPKI are really very simple. But if you would
 `bin\karaf` (windows) or `bin/karaf` (other OS)
 
 ## Run the demo scripts
-In the OSGi console, call `source <OSGi batch script file>`, the demo script files are in folder `xipki/demo` and can be retrieved from the following table.
+In the OSGi console, call `source <OSGi batch script file>`, the demo script files are in folder `xipki/demo` and can be retrieved from the following table. The generated keys, certificates and CRLs are saved in folder `output`.
 
 |Signature Algorithm \ Key container |  PKCS#12  | PKCS#11 (HSM simulator)|
 |:----------------:|:------------------:|:-----------------------:|
@@ -69,35 +69,5 @@ In the OSGi console, call `source <OSGi batch script file>`, the demo script fil
 |DSA               | dsa-demo.script    | hsm-dsa-demo.script     |
 |ECDSA             | ec-demo.script     | hsm-ec-demo.script      |
 |PlainECDSA (BSI)  | plainec-demo.script| hsm-plainec-demo.script |
-
-
-* CA key in PKCS#12 file and certificates are 
-      ```sh
-      xipki/demo/rsa-demo.script
-      ```
-       
-* For EC key in PKCS#12 file
-      ```sh
-      xipki/demo/ec-demo.script
-      ```
-
-* For DSA key in PKCS#12 file
-      ```sh
-      xipki/demo/dsa-demo.script`
-      ``` 
-* For RSA key in PKCS#11 device (simulator)
-      ```sh
-      xipki/demo/hsm-rsa-demo.script
-      ```
-       
-* For EC key in PKCS#11 device (simulator)
-      ```sh
-      xipki/demo/hsm-ec-demo.script
-      ```
-* For DSA key in PKCS#11 device (simulator)
-      ```sh
-      xipki/demo/hsm-dsa-demo.script
-      ```
-The generated keys, certificates, CRLs are saved in folder `output`
 
 [_Back to Home_](Home)
