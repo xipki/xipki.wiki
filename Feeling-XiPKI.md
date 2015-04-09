@@ -19,22 +19,30 @@ Installation and configuratiom of XiPKI are really very simple. But if you would
 * Enrollment of certificates from
 
  * root CA 'RCA1'
-   * sub CA certificate 'SubCA1.der'
-   * sub CA certificate 'SubCAwithCRL1.der'
-   * cross certificate 'Cross1.der' 
+    * sub CA certificate 'SubCA1.der'
+    * sub CA certificate 'SubCAwithCRL1.der'
+    * cross certificate 'Cross1.der'
 
  * sub CAs 'SubCA1'
-   * end entity certificates
+    * end entity certificates
 
  * sub CA 'SubCAwithCRL1'
-   * end entity certificates
+    * end entity certificates
 
 * Revocation of certificates
 
 * Generatation of CRL
+
+* QA: negative enrollment of certificates
+
+* QA: check the generated Certificates
  
 * Set up XiPKI OCSP responder
 
 * Retrieval the certificate status via OCSP
+
+* Performance test of XiPKI CA
+
+* Performance test of XiPKI OCSP responder
 
 [_Back to Home_](Home)
