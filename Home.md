@@ -1,3 +1,15 @@
+For details of XiPKI please refer to the following pages:
+* [What is PKI?](What is PKI%3F)
+* [Supported Standards] (Supported Standards)
+* [Supported Certificate Signature Algorithms] (Supported Certificate Signature Algorithms)
+* [Supported Environments] (Supported Environments)
+* [Feeling XiPKI](Feeling XiPKI)
+* [Install XiPKI](Install XiPKI)
+* [Basic Technologies](Basic Technologies)
+* [Configure CA](Configure CA)
+* [Configure OCSP](Configure OCSP)
+* [FAQ](FAQ)
+
 What is XiPKI?
 
 Extensible, simple, fast, reliable. XiPKI (eXtensible and sImple Public Infrastructure) is a zero-overhead production PKI. XiPKI consists of following components:
@@ -32,15 +44,3 @@ The embedded database tool enables smoothy change of backend database system and
 XiPKI OCSP responder supports the germany Common PKI standard.
 
 The embedded health check reports whether the underlying component, either CA or OCSP responder, is still healthy. This enables the external monitor system to control the healthy status of the CAs and OCSP responders, and helps the fail-over mananger and load-balancing manager to route the requests.
-
-For more details please refer to the following pages:
-* [What is PKI?](What is PKI%3F)
-* [Supported Standards] (Supported Standards)
-* [Supported Certificate Signature Algorithms] (Supported Certificate Signature Algorithms)
-* [Supported Environments] (Supported Environments)
-* [Feeling XiPKI](Feeling XiPKI)
-* [Install XiPKI](Install XiPKI)
-* [Basic Technologies](Basic Technologies)
-* [Configure CA](Configure CA)
-* [Configure OCSP](Configure OCSP)
-* [FAQ](FAQ)
