@@ -1,3 +1,5 @@
+[_Back to Home_](Home)
+
 XiPKI can issue certificates signed with the following algorithms.
 
 * For CA key of type RSA
@@ -29,3 +31,5 @@ SHA224          | SHA224withECDSA | SHA224withPlainECDSA
 SHA256          | SHA256withECDSA | SHA256withPlainECDSA
 SHA384          | SHA384withECDSA | SHA384withPlainECDSA 
 SHA512          | SHA512withECDSA | SHA512withPlainECDSA 
+
+[_Back to Home_](Home)
