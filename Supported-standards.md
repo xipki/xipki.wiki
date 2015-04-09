@@ -54,7 +54,7 @@
 
 # PKCS Serials
 
-The [PKCS series](http://germany.emc.com/emc-plus/rsa-labs/standards-initiatives/public-key-cryptography-standards.htm) of cryptographic standards is managed by RSA Security Inc. The PKCS standards have moved beyond being proprietary and have equivalent standing in most of the PKI community as IETF or IEEE standards.
+The [PKCS series](http://germany.emc.com/emc-plus/rsa-labs/standards-initiatives/public-key-cryptography-standards.htm) of cryptographic standards is managed by RSA Laboratories. The PKCS standards have moved beyond being proprietary and have equivalent standing in most of the PKI community as IETF or IEEE standards.
 
 [PKCS#1](http://germany.emc.com/emc-plus/rsa-labs/standards-initiatives/pkcs-rsa-cryptography-standard.htm) - RSA Cryptography Standard
 
