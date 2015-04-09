@@ -27,8 +27,7 @@ XiPKI should run on all operation systems with Java Runtime Environments mention
  * H2
  * HSQLDB
 
-* HSM
-
+# HSM
 XiPKI accesses the HSM via PKCS#11. It should support HSMs with well implemented PKCS#11 library. Below is a list of tested HSMs:
  * Thales nCipher Solo (PCI Card)
  * Thales nCipher Connect (network)
