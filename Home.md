@@ -6,7 +6,7 @@ For details of XiPKI please refer to the following pages:
 * [Supported Environments] (Supported Environments)
 * [Feeling XiPKI](Feeling XiPKI)
 * [Install XiPKI](Install XiPKI)
-* [Access to PKCS#11 Devices](Access-to-PKCS#11-Devices)
+* [Access to PKCS#11 Devices](Access-to-PKCS%2311-Devices)
 * [Configure CA](Configure CA)
 * [Configure OCSP](Configure OCSP)
 * [FAQ](FAQ)
