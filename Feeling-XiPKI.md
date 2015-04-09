@@ -2,7 +2,7 @@
 
 Installation and configuratiom of XiPKI are really very simple. But if you would like to just feel it first, you can use the delivered demo scripts for the following tasks:
 
-* Initialization the databases
+* Initialization of databases
 
 * Addition of a root CA named 'RCA1'
  * issues certificates for sub CA
@@ -39,10 +39,56 @@ Installation and configuratiom of XiPKI are really very simple. But if you would
  
 * Set up XiPKI OCSP responder
 
-* Retrieval the certificate status via OCSP
+* Retrieval certificate status via OCSP
 
 * Performance test of XiPKI CA
 
 * Performance test of XiPKI OCSP responder
+
+## Prepare environments
+ Make sure that the [requirements of JRE](Supported Environments) are satisfied and the environment variable 'JAVA_HOME' points to the JRE installation folder.
+
+## Downdload XiPKI
+ Download the binary of XiPKI (xipki-<version>.zip for Windows and xipki-<version>.tar.gz for other operation systems)
+
+## Install XiPKI
+ Just unpack the downloaded binary of XiPKI.
+
+## Start XiPKI
+ In the installation directory of XiPKI, call
+
+`bin\karaf` (windows) or `bin/karaf` (other OS)
+
+## Run the demo scripts
+In the OSGi console, call `source <OSGi batch script file>`, where the script file is
+
+* For RSA key in PKCS#12 file
+      ```sh
+      xipki/demo/rsa-demo.script
+      ```
+       
+* For EC key in PKCS#12 file
+      ```sh
+      xipki/demo/ec-demo.script
+      ```
+
+* For DSA key in PKCS#12 file
+      ```sh
+      xipki/demo/dsa-demo.script`
+      ``` 
+* For RSA key in PKCS#11 device (simulator)
+      ```sh
+      xipki/demo/hsm-rsa-demo.script
+      ```
+       
+* For EC key in PKCS#11 device (simulator)
+      ```sh
+      xipki/demo/hsm-ec-demo.script
+      ```
+* For DSA key in PKCS#11 device (simulator)
+      ```sh
+      xipki/demo/hsm-dsa-demo.script
+      ```
+The generated keys, certificates, CRLs are saved in folder `output`
 
 [_Back to Home_](Home)
