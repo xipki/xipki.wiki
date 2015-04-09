@@ -39,8 +39,8 @@ For more details please refer to the following pages:
 * [Supported Certificate Signature Algorithms] (Supported Certificate Signature Algorithms)
 * [Supported Environments] (Supported Environments)
 * [Feeling XiPKI](Feeling XiPKI)
-* [Install XiPKI]
-* [Basic technologies]
-* [Configure CA]
-* [Configure OCSP]
+* [Install XiPKI](Install XiPKI)
+* [Basic Technologies](Basic Technologies)
+* [Configure CA](Configure CA)
+* [Configure OCSP](Configure OCSP)
 * [FAQ](FAQ)
