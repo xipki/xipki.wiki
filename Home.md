@@ -36,6 +36,7 @@ The embedded health check reports whether the underlying component, either CA or
 For more details please refer to the following pages:
 * [What is PKI?](What is PKI%3F)
 * [Supported Standards] (Supported Standards)
+* [Supported Certificate Signature Algorithms] (Supported Certificate Signature Algorithms)
 * [Supported Environments] (Supported Environments)
 * [Feeling XiPKI](Feeling XiPKI)
 * [Install XiPKI]
