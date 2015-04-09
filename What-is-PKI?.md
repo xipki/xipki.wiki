@@ -1,3 +1,5 @@
+[Back to Home](Home)
+
 The comprehensive system required to provide public-key encryption and digital signature services is known as a public-key infrastructure.The purpose of a public-key infrastructure is to create, manage, distribute, use, store, and revoke digital certificates.
 
 A PKI centers on, but is not limited to, the Certification Authority (CA), the Registration Authority (RA), and the Certificate Status Validation Service.
@@ -30,3 +32,5 @@ The OCSP provides up-to-date status of a certificate. The client ask an OCSP res
 * [PKI Deployment - Business Issues (pdf)](http://www.oasis-pki.org/whitepaper/deployment.pdf)
 * [PKI Basics - A Business Perspective (pdf)](http://www.oasis-pki.org/pdfs/PKI_Basics-A_business_perspective.pdf)
 * [PKI Basics - A Technical Perspective (pdf)](http://www.oasis-pki.org/pdfs/PKI_Basics-A_technical_perspective.pdf)
+
+[Back to Home](Home)
