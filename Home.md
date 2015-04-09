@@ -1,6 +1,6 @@
 What is XiPKI?
 
-Fast, simple, reliable. XiPKI (eXtensible and sImple Public Infrastructure) is a zero-overhead production PKI. XiPKI consists of following components:
+Extensible, simple, fast, reliable. XiPKI (eXtensible and sImple Public Infrastructure) is a zero-overhead production PKI. XiPKI consists of following components:
 * Certification authority (CA),
 * OCSP responder,
 * CA client SDK,
