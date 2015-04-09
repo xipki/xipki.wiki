@@ -1,4 +1,4 @@
-[Back to Home](Home)
+[_Back to Home_](Home)
 
 ## Java Runtime Environment
 
@@ -20,8 +20,7 @@ XiPKI should run on all operation systems with Java Runtime Environments mention
 
 # Database
  * DB2
- * Oracle
- * Oracle RAC
+ * Oracle (RAC)
  * PostgreSQL
  * MySQL
  * H2
@@ -32,4 +31,4 @@ XiPKI accesses the HSM via PKCS#11. It should support HSMs with well implemented
  * Thales nCipher Solo (PCI Card)
  * Thales nCipher Connect (network)
 
-[Back to Home](Home)
+[_Back to Home_](Home)
