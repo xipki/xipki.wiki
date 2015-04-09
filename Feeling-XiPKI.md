@@ -4,6 +4,8 @@ Installation and configuratiom of XiPKI are really very simple. But if you would
 
 * Initialization of databases
 
+* Generation of keys
+
 * Addition of a root CA named 'RCA1'
  * issues certificates for sub CA
  * issues cross certificates
