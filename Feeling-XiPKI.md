@@ -60,9 +60,18 @@ Installation and configuratiom of XiPKI are really very simple. But if you would
 `bin\karaf` (windows) or `bin/karaf` (other OS)
 
 ## Run the demo scripts
-In the OSGi console, call `source <OSGi batch script file>`, where the script file is
+In the OSGi console, call `source <OSGi batch script file>`, the demo script files are in folder `xipki/demo` and can be retrieved from the following table.
 
-* For RSA key in PKCS#12 file
+|Signature Algorithm \ Key container |  PKCS#12  | PKCS#11 (HSM simulator)|
+|:----------------:|:------------------:|:-----------------------:|
+|RSA PKCS#1v1.5    | rsa-demo.script    | hsm-rsa-demo.script     |
+|RSA PSS           | rsapss-demo.script | hsm-rsapss-demo.script  |
+|DSA               | dsa-demo.script    | hsm-dsa-demo.script     |
+|ECDSA             | ec-demo.script     | hsm-ec-demo.script      |
+|PlainECDSA (BSI)  | plainec-demo.script| hsm-plainec-demo.script |
+
+
+* CA key in PKCS#12 file and certificates are 
       ```sh
       xipki/demo/rsa-demo.script
       ```
