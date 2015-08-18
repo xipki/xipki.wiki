@@ -51,7 +51,7 @@ Installation and configuratiom of XiPKI are really very simple. But if you would
  Make sure that the [requirements of JRE](Supported Environments) are satisfied and the environment variable 'JAVA_HOME' points to the JRE installation folder.
 
 ## Downdload xipki PKI
- Download the binary of XiPKI (xipki-pki-<version>.zip for Windows and xipki-pki-<version>.tar.gz for other operation systems)
+ Download the binary of XiPKI (`xipki-pki-<version>.zip` for Windows and `xipki-pki-<version>.tar.gz` for other operation systems)
 
 ## Install xipki PKI
  Just unpack the downloaded binary of xipki PKI.
