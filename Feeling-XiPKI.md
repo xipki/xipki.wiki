@@ -43,15 +43,11 @@ Installation and configuratiom of XiPKI are really very simple. But if you would
 
 * Retrieval certificate status via OCSP
 
-* Performance test of XiPKI CA
-
-* Performance test of XiPKI OCSP responder
-
 ## Prepare environments
  Make sure that the [requirements of JRE](Supported Environments) are satisfied and the environment variable 'JAVA_HOME' points to the JRE installation folder.
 
 ## Downdload xipki PKI
- Download the binary of XiPKI (`xipki-pki-<version>.zip` for Windows and `xipki-pki-<version>.tar.gz` for other operation systems)
+ Download the binary of XiPKI `xipki-pki-<version>.tar.gz`
 
 ## Install xipki PKI
  Just unpack the downloaded binary of xipki PKI.
@@ -62,14 +58,6 @@ Installation and configuratiom of XiPKI are really very simple. But if you would
 `bin\karaf` (windows) or `bin/karaf` (other OS)
 
 ## Run the demo scripts
-In the OSGi console, call `source <OSGi batch script file>`, the demo script files are in folder `xipki/demo` and can be retrieved from the following table. The generated keys, certificates and CRLs are saved in folder `output`.
-
-|Signature Algorithm \ Key container |  PKCS#12  | PKCS#11 (HSM simulator)|
-|:----------------:|:----------------------:|:-----------------------:|
-|RSA PKCS#1v1.5    | p12-rsa-demo.script    | p11-rsa-demo.script     |
-|RSA PSS           | p12-rsapss-demo.script | p11-rsapss-demo.script  |
-|DSA               | p12-dsa-demo.script    | p11-dsa-demo.script     |
-|ECDSA             | p12-ec-demo.script     | p11-ec-demo.script      |
-|PlainECDSA (BSI)  | p12-plainec-demo.script| p11-plainec-demo.script |
+In the OSGi console, call `source xipki/demo/demo.script` to demonstrate the whole life-cycle (key generation, database initialization, CA installation, certificate enrollment, OCSP server installation, OCSP status, etc.). The generated keys, certificates and CRLs are saved in folder `output`, and the log files are located in the folder data/log.
 
 [_Back to Home_](Home)
