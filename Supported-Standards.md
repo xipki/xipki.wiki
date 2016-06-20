@@ -1,5 +1,11 @@
 [_Back to Home_](Home)
 
+# eIDAS
+
+EN 319 411
+
+EN 319 412
+
 # IETF RFCs
 
 [RFC5280](https://tools.ietf.org/html/rfc5280) - Internet X.509 Public Key Infrastructure Certificate and Certificate Revocation List (CRL) Profile. Obsoletes RFC 3280
@@ -52,6 +58,10 @@
 
 [RFC2313](https://tools.ietf.org/html/rfc2313) - PKCS#1: RSA Encryption Version 1.5
 
+[RFC4262](https://tools.ietf.org/html/rfc4262) - X.509 Certificate Extension for Secure/Multipurpose Internet Mail Extensions (S/MIME) Capabilities
+
+[RFC7633](https://tools.ietf.org/html/rfc7633) - X.509v3 Transport Layer Security (TLS) Feature Extension
+
 # PKCS Serials
 
 The [PKCS series](http://germany.emc.com/emc-plus/rsa-labs/standards-initiatives/public-key-cryptography-standards.htm) of cryptographic standards is managed by RSA Laboratories. The PKCS standards have moved beyond being proprietary and have equivalent standing in most of the PKI community as IETF or IEEE standards.
@@ -77,5 +87,8 @@ The [PKCS series](http://germany.emc.com/emc-plus/rsa-labs/standards-initiatives
 [BSI TR-03111](https://www.bsi.bund.de/DE/Publikationen/TechnischeRichtlinien/tr03111/index_htm.html) Technical Guideline TR-03111: Elliptic Curve Cryptography version 2.0
 
 [gemSpec_PKI](https://gematik.de/cms/media/dokumente/ors1_release_1_4/ORS1_Uebergreifende_Spezifikationen_20140929.zip) Gematik (health care organization) PKI Specification for the phase ORS1 (online rollout level 1)
+
+# IETF Drafs
+[draft-gutmann-scep] (https://datatracker.ietf.org/doc/draft-gutmann-scep/) - Simple Certificate Enrolment Protocol (SCEP)
 
 [_Back to Home_](Home)
